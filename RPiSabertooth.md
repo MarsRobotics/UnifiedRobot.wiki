@@ -1,4 +1,4 @@
-This is the [Python library](MarsRobotics/UnifiedRobot/lib/RPiSabertooth.py) we created to control Sabertooth DC Motor controllers. These are complex motor controllers with various modes of motor control. We are using the "Packetized Serial" mode. These motor controllers can be found [here](https://www.dimensionengineering.com/products/sabertooth2x25).
+This is the [Python library](https://github.com/MarsRobotics/UnifiedRobot/blob/master/lib/RPi_Sabertooth.py) we created to control Sabertooth DC Motor controllers. These are complex motor controllers with various modes of motor control. We are using the "Packetized Serial" mode. These motor controllers can be found [here](https://www.dimensionengineering.com/products/sabertooth2x25).
 
 Packetized Serial
 =================
