@@ -17,8 +17,9 @@ Basically it looks like this:
 ```python
 pulse = DigitalOutputDevice(PUL_PIN)
 enable = DigitalOutputDevice(ENA_PIN, active_high=False)#active_high=False means that enable is set to run as active-low, so we don't have to worry about inverting the enable every time
-dir = DigitalOutputDevice(DIR_PIN)
+direction = DigitalOutputDevice(DIR_PIN)
 enable.on()
+dir.on()#we don't really know which way it'll turn now... Fun surprises!
 for i in range(3000):#run for 3000 steps
     pulse.on()
     sleep(500 / 1000000)#divide by 1000000 to convert to μs
