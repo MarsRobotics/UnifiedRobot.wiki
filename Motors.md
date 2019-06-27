@@ -14,7 +14,7 @@ So how do we control the stepper motor controllers? The main part is Pulse Frequ
 The rest of the control of the stepper motor controller is the ENA(enable) pin and the DIR(direction) pin. Basically, the enable pin just lets the controller know whether we want it to actively hold its position (can waste energy and make the motors heat up though). Also, NOTE THAT ENA IS ACTIVE-LOW (set it to LOW to enable the motor). The direction pin is there because the pulse pin can't tell the controller which way we want to turn, just when and how quickly. Therefore, we set the direction pint to HIGH to make it go one way and LOW to make it go the other way (you'll have to figure out which is CW and which is CCW through trial and error).
 
 Basically it looks like this:
-`
+```python
 pulse = DigitalOutputDevice(PUL_PIN)
 enable = DigitalOutputDevice(ENA_PIN, active_high=False)#active_high=False means that enable is set to run as active-low, so we don't have to worry about inverting the enable every time
 dir = DigitalOutputDevice(DIR_PIN)
@@ -24,5 +24,5 @@ for i in range(3000):#run for 3000 steps
     sleep(500 / 1000000)#divide by 1000000 to convert to μs
     pulse.off()
     sleep(500 / 1000000)
-`
+```
 TODO: Make a library for this!
