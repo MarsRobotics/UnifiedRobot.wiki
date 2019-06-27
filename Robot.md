@@ -1,0 +1,8 @@
+The Robot API
+=============
+
+This wiki discusses the development and use of the Robot API. This includes the ways to access different parts of the robot and run different commands.
+Check out:
+
+1. Motors - This discusses how we control different motors on the robot
+2. Threading - This discusses how we use multithreading to make multiple commands run at the same time
