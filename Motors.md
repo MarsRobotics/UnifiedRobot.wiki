@@ -2,7 +2,7 @@ This wiki discusses the various motors on the robot and how we interface with th
 
 DC Motors
 =========
-These are you standard, run-of-the-mill motors that run on Direct Current with their speed varying based on the voltage given to them. However, since our microcontrollers cannot control the output of the pins themselves, they need some help from their motor controller friends. In this case, we chose to use [Sabertooth](https://www.dimensionengineering.com/products/sabertooth2x25) motor controllers to get the job done. They are expensive buy they have some very nice features. As for interfacing with them, lucky for you, we already have an [API](RPiSabertooth) to show you that! Just scroll down to the API header.
+These are you standard, run-of-the-mill motors that run on Direct Current with their speed varying based on the voltage given to them. However, since our microcontrollers cannot control the output of the pins themselves, they need some help from their motor controller friends. In this case, we chose to use [Sabertooth](https://www.dimensionengineering.com/products/sabertooth2x25) motor controllers to get the job done. They are expensive buy they have some very nice features. As for interfacing with them, lucky for you, we already have an [API](RPiSabertooth#API) to show you that!
 
 As for what we use these for, they are all over, most notably the entire drive system, articulation and drive.
 
