@@ -1,0 +1,1 @@
+The config.xml file is part of the Robot API which holds all the constants used to run the robot. This XML file is parsed using the xml.etree.ElementTree module in Python. Below is a list of the constants stored and their purpose.
