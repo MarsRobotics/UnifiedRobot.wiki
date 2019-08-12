@@ -6,3 +6,4 @@ Check out:
 
 1. [Motors](Motors) - This discusses how we control different motors on the robot
 2. [Threading](Threading) - This discusses how we use multithreading to make multiple commands run at the same time
+3. [Config](Config) - This discusses how we store and use constants on the robot and what the existing ones are.
