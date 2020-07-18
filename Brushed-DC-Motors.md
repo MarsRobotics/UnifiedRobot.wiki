@@ -1,1 +1,3 @@
-Yo
+These are your standard, run-of-the-mill motors that run on Direct Current with their speed varying based on the voltage given to them. However, since our microcontrollers cannot control the output of the pins themselves, they need some help from their motor controller friends. In this case, we chose to use [Sabertooth](https://www.dimensionengineering.com/products/sabertooth2x25) motor controllers to get the job done. They are expensive buy they have some very nice features. As for interfacing with them, lucky for you, we already have an [API](RPiSabertooth#API) to show you that!
+
+These types of motors are currently being phased out of the project in favor of servos and Brushless DC(BLDC) motors!
