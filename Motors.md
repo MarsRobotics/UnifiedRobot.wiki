@@ -1,9 +1,6 @@
 This wiki discusses the various motors on the robot and how we interface with them. These problems were all implemented in the [Arduino Code](https://github.com/MarsRobotics/Arduino-Code/blob/master/Arduino_Code/Arduino_Code.ino) previously, so if you don't mind reading the Arduino C++, that could help you also see some more examples.
 
 # Brushed DC Motors
-These are your standard, run-of-the-mill motors that run on Direct Current with their speed varying based on the voltage given to them. However, since our microcontrollers cannot control the output of the pins themselves, they need some help from their motor controller friends. In this case, we chose to use [Sabertooth](https://www.dimensionengineering.com/products/sabertooth2x25) motor controllers to get the job done. They are expensive buy they have some very nice features. As for interfacing with them, lucky for you, we already have an [API](RPiSabertooth#API) to show you that!
-
-As for what we use these for, they are all over, most notably the entire drive system, articulation and drive.
 
 # Stepper Motors
 Stepper motors are special, brushless DC motors. Inside they have coils which pull the rotor along. They are called stepper motors because every time the next coil turns on, one step is performed which turns the rotor a consistent distance. To control these directly would be quite challenging, so instead we use [stepper motor controllers](https://www.omc-stepperonline.com/digital-stepper-driver/digital-stepper-driver-03-22a-18-30vdc-for-nema-8-11-14-16-17-stepper-motor-dm320t.html) which are like the Sabertooth, but for stepper motors. It is worth noting that we have a few different motor controllers for our stepper motors, but they still all work the same.
