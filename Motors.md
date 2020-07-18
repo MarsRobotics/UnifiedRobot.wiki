@@ -1,7 +1,7 @@
 This wiki discusses the various motors on the robot and how we interface with them. These problems were all implemented in the [Arduino Code](https://github.com/MarsRobotics/Arduino-Code/blob/master/Arduino_Code/Arduino_Code.ino) previously, so if you don't mind reading the Arduino C++, that could help you also see some more examples.
 
-# Brushed DC Motors
-# Brushless DC Motors
+# [Brushed DC Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Brushed_DC_Motors)
+# [Brushless DC Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Brushless_DC_Motors)
 # Stepper Motors
 Stepper motors are special, brushless DC motors. Inside they have coils which pull the rotor along. They are called stepper motors because every time the next coil turns on, one step is performed which turns the rotor a consistent distance. To control these directly would be quite challenging, so instead we use [stepper motor controllers](https://www.omc-stepperonline.com/digital-stepper-driver/digital-stepper-driver-03-22a-18-30vdc-for-nema-8-11-14-16-17-stepper-motor-dm320t.html) which are like the Sabertooth, but for stepper motors. It is worth noting that we have a few different motor controllers for our stepper motors, but they still all work the same.
 
