@@ -4,3 +4,4 @@ This wiki discusses the various motors on the robot and how we interface with th
 # [Brushless DC Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Brushless-DC-Motors)
 # [Servo Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Servo-Motors)
 # [Stepper Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Stepper-Motors)
+# [Drive Motors](Trinamics-(Drive)-Motors)
