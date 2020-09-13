@@ -1,5 +1,5 @@
 The motors which drive the wheels of the robot are the [Trinamics PD42-x-1670](https://www.trinamic.com/products/drives/details/pd42-x-1670/).
-These motors are [Brushless DC](Brushless DC Motors) [Servo](Servo Motors) motors with a plethora of sensors and control schemes.
+These motors are [Brushless DC](Brushless_DC_Motors) [Servo](Servo_Motors) motors with a plethora of sensors and control schemes.
 You can set the torque, velocity, and position of the motor as well as read them back. The position control is absolute.
 
 Now, let's talk about how to control one.
