@@ -8,10 +8,14 @@ You need to set up the RPi with the [PiCan](https://copperhilltech.com/pican2-co
 From here, you will use the screw terminal and install the CAN_H and CAN_L wires from your CAN bus. This should be a rail on a breadboard or the like. The CAN_H and CAN_L rails will also connect to the motor's CAN_H(pin 3) and CAN_L(pin 4) pins, respectively. More information about the four pins 
 
 If you are using a Pi that is already set up and connected, then you just need to run this command to initialize the can interface:
+
 sudo /sbin/ip link set can0 up type can bitrate 500000
+
 From here, everything is controlled by our library. If you have the repo cloned, go to the lib folder and there is the "TrinamicsMotor.py" file.
 "from TrinamicsMotor import TrinamicsMotor" will import the class you need.
+
 Now, you can instantiate the TrinamicsMotor class and control the motor.
+
 Currently there are 6 functions:
 1. getTorque() - Return the torque(current) in milli-Amps drawn
 2. getVelocity() - Returns the current velocity of the motor in rpms. Note that this is an unsigned integer, so if you go negative, your are going MAX_INT - velocity... AKA a really big number. We'll find a way to fix this eventually. Maybe by: if(vel > 2 billion): vel -= MAX_INT... Or whatever the proper syntax for that is.
