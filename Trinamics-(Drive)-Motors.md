@@ -11,7 +11,7 @@ From here, you will use the screw terminal and install the CAN_H and CAN_L wires
 # Controlling a Set-up Pi
 If you are using a Pi that is already set up and connected, then you just need to run this command to initialize the can interface:
 
-sudo /sbin/ip link set can0 up type can bitrate 500000
+sudo /sbin/ip link set can0 up type can bitrate 1000000
 
 From here, everything is controlled by our library. If you have the repo cloned, go to the lib folder and there is the "TrinamicsMotor.py" file.
 "from TrinamicsMotor import TrinamicsMotor" will import the class you need.
