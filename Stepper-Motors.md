@@ -9,10 +9,12 @@ pulse = DigitalOutputDevice(PUL_PIN)#This assumes you have constants named PUL_P
 enable = DigitalOutputDevice(ENA_PIN, active_high=False)#active_high=False means that enable is set to run as active-low, so we don't have to worry about inverting the enable every time
 direction = DigitalOutputDevice(DIR_PIN)
 enable.on()
-direction.on()#we don't really know which way it'll turn now... Fun surprises!
+direction.on()#we don't really know which way it'll turn now... Fun surprises! (It depends on how you wired up the motor windings)
 for i in range(3000):#run for 3000 steps
     pulse.on()
     sleep(500 / 1000000)#divide by 1000000 to convert to μs
     pulse.off()
     sleep(500 / 1000000)
 ```
+
+It is also worth noting: since steppers step very precisely with each pulse, we can also accurately track the position of the rotor of the stepper motor. For instance, we are using steppers to rotate our wheels. These wheels need to go to very specific angles to drive effectively. As such, the robot must always know where the wheels are. This is possible because we know how many steps it takes to rotate the rotor 360 degrees. (In our case, 200 steps per revolution). There is also a gearbox that is 60:1, so it takes 60 rotor revolutions to turn the wheels 360 degrees. As such, it takes 200*60 = 12000 steps per wheel revolution. With this knowledge, we can determine the precise angle that the wheel is away from its starting angle (down to 0.03 degrees!) The only problem then is determining the starting angle. There are many solutions to this. In our case, we use limit switches or hall-effect sensors which basically tell the robot when the robot has reached a particular angle.
