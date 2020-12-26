@@ -5,4 +5,4 @@ This wiki discusses the various motors on the robot and how we interface with th
 # [Servo Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Servo-Motors)
 # [Stepper Motors](https://github.com/MarsRobotics/UnifiedRobot/wiki/Stepper-Motors)
 # [Drive Motors](Trinamics-(Drive)-Motors)
-# [Linear Actuators and Servos] (Linear-Actuators-and-Servos)
+# [Linear Actuators and Servos](Linear-Actuators-and-Servos)
