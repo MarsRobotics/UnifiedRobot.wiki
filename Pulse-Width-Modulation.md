@@ -15,3 +15,4 @@ The duty cycle is the important part of PWM because it tells the receiver what t
 Here is an image example of what a PWM signal would look like:
 
 ![PWM example image](https://protostack.com.au/wp-content/uploads/atmega168a_pwm_02.jpg)
+Notice that the period of all these signals is the same. The only change is how much of that period is spent high versus low.
