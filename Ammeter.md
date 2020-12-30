@@ -32,7 +32,7 @@ So yeah, if you want to write that 40960 to the Calibration Register of an INA21
 Address  W   Reg Addr   first 8     next 8  
 Note that every (ack) is the bit where the INA219 acknowledges that it has received data. This should be pulled low by the INA219.  
 **Note that you should create a START condition before sending data and a STOP condition after**  
-Start condition: Pull SDA from high to low while SCL is high.  
-Stop condition: Pull SDA from low to high while SCL is high.  
+**Start condition:** Pull SDA from high to low while SCL is high.  
+**Stop condition:** Pull SDA from low to high while SCL is high.  
 Awesome, now you're set. Oh, except for reading from a register. Figure 16 shows that reading a register does not consist of sending a pointer address, so how do you read a register? See Figure 18. You start a write operation but end it after sending the register pointer. Once that register pointer is sent, that will be the register that is read from when you perform a read operation. In other words, if you want to keep reading current, you only have to set the register pointer once and then you can just queue up read operations by sending the address of the INA219 without needing to worry about the address of the current register.  
 Good luck!
