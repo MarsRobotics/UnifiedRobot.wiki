@@ -29,7 +29,7 @@ The following page (two pages after the start of 8.5.6) also contains a timing d
 In any case, you just need to know which register you want to read/write from/to. There are only five registers with addresses 1-5 and only two of them can be written to so it isn't too hard. You can check out all that info under 8.6. The configuration register can set some interesting stuff if you're interested.  
 So yeah, if you want to write that 40960 to the Calibration Register of an INA219 with an address of 69 (Nice) (This would be V+ on both A0 and A1 btw), it would look like this:  
 0100 0101 0(ack) 00000101 (ack) 10100000 (ack) 00000000 (ack)  
-Address   W      Reg Addr       first 8        next 8  
+Address   W      Reg Addr       first 8        next 8  
 Note that every (ack) is the bit where the INA219 acknowledges that it has received data. This should be pulled low by the INA219.  
 **Note that you should create a START condition before sending data and a STOP condition after**  
 Start condition: Pull SDA from high to low while SCL is high.  
